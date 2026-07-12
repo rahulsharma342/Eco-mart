@@ -74,6 +74,7 @@
   filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.6));
 }
 
+/* Tablet */
 @media (max-width: 991px) {
   .music-image {
     width: 42%;
@@ -81,16 +82,29 @@
   .music-image img {
     max-height: 280px;
   }
+  .music-heading {
+    font-size: 28px;
+  }
 }
 
+/* Small tablet / large mobile */
 @media (max-width: 767px) {
   .music-banner-inner {
     padding: 32px 24px;
-    justify-content: center !important;
+    flex-direction: column;
     text-align: center;
   }
   .music-content {
     max-width: 100%;
+    order: 1;
+  }
+  .music-image {
+    width: 70%;
+    order: 0;
+    margin-bottom: 16px;
+  }
+  .music-image img {
+    max-height: 220px;
   }
   .music-heading {
     font-size: 24px;
@@ -99,7 +113,29 @@
     justify-content: center;
     display: flex;
   }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .music-banner-inner {
+    padding: 24px 16px;
+    min-height: auto;
+  }
   .music-image {
-    display: none !important;
+    width: 85%;
+  }
+  .music-image img {
+    max-height: 180px;
+  }
+  .music-heading {
+    font-size: 20px;
+  }
+  .music-countdown .countdown-block {
+    width: 52px;
+    height: 52px;
+  }
+  .btn-buy-now {
+    padding: 10px 24px;
+    font-size: 14px;
   }
 }
