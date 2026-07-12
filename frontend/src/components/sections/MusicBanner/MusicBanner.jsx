@@ -27,7 +27,7 @@ const MusicBanner = () => {
 
           <div className="music-image d-none d-md-block">
             <img
-              src="/src/assets/images/hero/jbl.png"
+                src="/assets/images/hero/jbl.png"
               alt="JBL Boombox Speaker"
               className="img-fluid"
             />

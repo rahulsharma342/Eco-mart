@@ -1,7 +1,7 @@
 export const exploreProductsData = [
   {
     id: 1,
-    image: "/src/assets/images/explore/dogfood.png",
+      image: "/assets/images/explore/dogfood.png",
     name: "Breed Dry Dog Food",
     price: 100,
     rating: 3,
@@ -9,7 +9,7 @@ export const exploreProductsData = [
   },
   {
     id: 2,
-    image: "/src/assets/images/explore/camera.png",
+      image: "/assets/images/explore/camera.png",
     name: "CANON EOS DSLR Camera",
     price: 360,
     rating: 4,
@@ -19,7 +19,7 @@ export const exploreProductsData = [
   },
   {
     id: 3,
-    image: "/src/assets/images/explore/laptop.png",
+      image: "/assets/images/explore/laptop.png",
     name: "ASUS FHD Gaming Laptop",
     price: 700,
     rating: 5,
@@ -27,7 +27,7 @@ export const exploreProductsData = [
   },
   {
     id: 4,
-    image: "/src/assets/images/explore/curology.png",
+    image: "/assets/images/explore/curology.png",
     name: "Curology Product Set",
     price: 500,
     rating: 4,
@@ -35,7 +35,7 @@ export const exploreProductsData = [
   },
   {
     id: 5,
-    image: "/src/assets/images/explore/car.png",
+      image: "/assets/images/explore/car.png",
     name: "Kids Electric Car",
     price: 960,
     rating: 5,
@@ -45,7 +45,7 @@ export const exploreProductsData = [
   },
   {
     id: 6,
-    image: "/src/assets/images/explore/cleats.png",
+      image: "/assets/images/explore/cleats.png",
     name: "Jr. Zoom Soccer Cleats",
     price: 1160,
     rating: 5,
@@ -54,7 +54,7 @@ export const exploreProductsData = [
   },
   {
     id: 7,
-    image: "/src/assets/images/explore/gamepad2.png",
+      image: "/assets/images/explore/gamepad2.png",
     name: "GP11 Shooter USB Gamepad",
     price: 660,
     rating: 5,
@@ -63,7 +63,7 @@ export const exploreProductsData = [
   },
   {
     id: 8,
-    image: "/src/assets/images/explore/jacket.png",
+      image: "/assets/images/explore/jacket.png",
     name: "Quilted Satin Jacket",
     price: 660,
     rating: 5,

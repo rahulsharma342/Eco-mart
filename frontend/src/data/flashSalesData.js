@@ -1,7 +1,7 @@
 export const flashSalesData = [
   {
     id: 1,
-    image: "/src/assets/images/flash-sales/gamepad.png",
+      image: "/assets/images/flash-sales/gamepad.png",
     discount: 40,
     name: "HAVIT HV-G92 Gamepad",
     price: 120,
@@ -11,7 +11,7 @@ export const flashSalesData = [
   },
   {
     id: 2,
-    image: "/src/assets/images/flash-sales/keyboard.png",
+      image: "/assets/images/flash-sales/keyboard.png",
     discount: 35,
     name: "AK-900 Wired Keyboard",
     price: 960,
@@ -22,7 +22,7 @@ export const flashSalesData = [
   },
   {
     id: 3,
-    image: "/src/assets/images/flash-sales/monitor.png",
+      image: "/assets/images/flash-sales/monitor.png",
     discount: 30,
     name: "IPS LCD Gaming Monitor",
     price: 370,
@@ -32,7 +32,7 @@ export const flashSalesData = [
   },
   {
     id: 4,
-    image: "/src/assets/images/flash-sales/chair.png",
+      image: "/assets/images/flash-sales/chair.png",
     discount: 25,
     name: "S-Series Comfort Chair",
     price: 375,
@@ -42,7 +42,7 @@ export const flashSalesData = [
   },
   {
     id: 5,
-    image: "/src/assets/images/flash-sales/chair2.png",
+      image: "/assets/images/flash-sales/chair2.png",
     discount: 25,
     name: "S-Series Comfort Chair",
     price: 375,
