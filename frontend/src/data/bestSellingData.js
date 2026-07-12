@@ -1,0 +1,37 @@
+export const bestSellingData = [
+  {
+    id: 1,
+    image: "/src/assets/images/best-selling/north-coat.png",
+    name: "The North Coat",
+    price: 260,
+    oldPrice: 360,
+    rating: 5,
+    reviews: 65,
+  },
+  {
+    id: 2,
+    image: "/src/assets/images/best-selling/bag.png",
+    name: "Gucci Duffle Bag",
+    price: 960,
+    oldPrice: 1160,
+    rating: 4,
+    reviews: 65,
+  },
+  {
+    id: 3,
+    image: "/src/assets/images/best-selling/cpu-cooler.png",
+    name: "RGB Liquid CPU Cooler",
+    price: 160,
+    oldPrice: 170,
+    rating: 5,
+    reviews: 65,
+  },
+  {
+    id: 4,
+    image: "/src/assets/images/best-selling/book-self.png",
+    name: "Small BookSelf",
+    price: 360,
+    rating: 5,
+    reviews: 65,
+  },
+];  

@@ -1,0 +1,25 @@
+.countdown-label {
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.countdown-value {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.countdown-colon {
+  font-weight: 700;
+  color: var(--color-primary);
+  align-self: flex-end;
+  margin-bottom: 4px;
+}
+
+@media (max-width: 575px) {
+  .countdown-value {
+    font-size: 14px;
+  }
+  .countdown-label {
+    font-size: 9px;
+  }
+}

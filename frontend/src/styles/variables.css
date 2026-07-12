@@ -1,0 +1,13 @@
+:root {
+  --color-primary: #DB4444;
+  --color-dark: #000000;
+  --color-text: #212529;
+  --color-text-muted: #6c757d;
+  --color-white: #ffffff;
+  --color-border: #e5e5e5;
+
+  --font-base: 'Poppins', sans-serif;
+
+  --topbar-height: 40px;
+  --navbar-height: 72px;
+}
