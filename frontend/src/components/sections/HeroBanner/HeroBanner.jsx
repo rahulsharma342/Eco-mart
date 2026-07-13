@@ -136,7 +136,7 @@ const HeroBanner = () => {
           </a>
         </div>
 
-        <div className="hero-image d-none d-lg-block" key={`img-${slide.id}`}>
+        <div className="hero-image" key={`img-${slide.id}`}>
           <img src={slide.image} alt={slide.heading} className="img-fluid" draggable="false" />
         </div>
       </div>
