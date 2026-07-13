@@ -102,3 +102,7 @@
     transform: translateY(0);
   }
 }
+.hero-banner {
+  user-select: none;
+}
+

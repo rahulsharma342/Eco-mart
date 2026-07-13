@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import "./HeroBanner.css";
 
 const slides = [
@@ -39,21 +39,88 @@ const slides = [
   },
 ];
 
+const SWIPE_THRESHOLD = 50; // minimum px drag/swipe distance to trigger slide change
+
 const HeroBanner = () => {
   const [activeSlide, setActiveSlide] = useState(0);
+  const touchStartX = useRef(0);
+  const touchEndX = useRef(0);
+  const isDragging = useRef(false);
 
+  // Auto-slide every 5 seconds
   useEffect(() => {
     const interval = setInterval(() => {
       setActiveSlide((prev) => (prev + 1) % slides.length);
     }, 5000);
-
     return () => clearInterval(interval);
   }, []);
+
+  const goToNext = () => {
+    setActiveSlide((prev) => (prev + 1) % slides.length);
+  };
+
+  const goToPrev = () => {
+    setActiveSlide((prev) => (prev - 1 + slides.length) % slides.length);
+  };
+
+  const handleSwipe = () => {
+    const distance = touchStartX.current - touchEndX.current;
+    if (distance > SWIPE_THRESHOLD) {
+      goToNext(); // swiped left -> next slide
+    } else if (distance < -SWIPE_THRESHOLD) {
+      goToPrev(); // swiped right -> previous slide
+    }
+  };
+
+  // Touch events (mobile)
+  const handleTouchStart = (e) => {
+    touchStartX.current = e.touches[0].clientX;
+  };
+
+  const handleTouchMove = (e) => {
+    touchEndX.current = e.touches[0].clientX;
+  };
+
+  const handleTouchEnd = () => {
+    handleSwipe();
+  };
+
+  // Mouse events (desktop drag)
+  const handleMouseDown = (e) => {
+    isDragging.current = true;
+    touchStartX.current = e.clientX;
+  };
+
+  const handleMouseMove = (e) => {
+    if (isDragging.current) {
+      touchEndX.current = e.clientX;
+    }
+  };
+
+  const handleMouseUp = () => {
+    if (isDragging.current) {
+      handleSwipe();
+      isDragging.current = false;
+    }
+  };
+
+  const handleMouseLeave = () => {
+    isDragging.current = false;
+  };
 
   const slide = slides[activeSlide];
 
   return (
-    <div className="hero-banner h-100">
+    <div
+      className="hero-banner h-100"
+      onTouchStart={handleTouchStart}
+      onTouchMove={handleTouchMove}
+      onTouchEnd={handleTouchEnd}
+      onMouseDown={handleMouseDown}
+      onMouseMove={handleMouseMove}
+      onMouseUp={handleMouseUp}
+      onMouseLeave={handleMouseLeave}
+    >
       <div className="hero-content d-flex align-items-center">
         <div className="hero-text" key={slide.id}>
           <div className="d-flex align-items-center gap-3 mb-4">
@@ -69,8 +136,8 @@ const HeroBanner = () => {
           </a>
         </div>
 
-        <div className="hero-image" key={`img-${slide.id}`}>
-          <img src={slide.image} alt={slide.heading} className="img-fluid" />
+        <div className="hero-image d-none d-lg-block" key={`img-${slide.id}`}>
+          <img src={slide.image} alt={slide.heading} className="img-fluid" draggable="false" />
         </div>
       </div>
 
