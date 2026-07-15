@@ -1,11 +1,34 @@
-.category-row {
+.category-slider {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
   scrollbar-width: none;
+  -ms-overflow-style: none;
+  cursor: grab;
+  user-select: none;
 }
 
-.category-row::-webkit-scrollbar {
+.category-slider::-webkit-scrollbar {
   display: none;
 }
 
+.category-slide-item {
+  flex: 0 0 auto;
+  width: 140px;
+}
+
+@media (max-width: 767px) {
+  .category-slide-item {
+    width: 110px;
+  }
+}
+
+@media (max-width: 575px) {
+  .category-slide-item {
+    width: 95px;
+  }
+}
 .category-card {
   width: 100%;
   min-width: 120px;
